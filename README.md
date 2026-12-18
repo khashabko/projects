@@ -9,7 +9,7 @@
 | خشبكو | khashabko/khashabko | django-rebuild | khashabko-web.onrender.com | Render: خدمة Static + خدمة Docker | Django + DRF، React + Vite + Tailwind، Postgres |
 | رابطة (منشار) | khashabko/rabita | main | monshar.onrender.com | Render: Docker | Django 5.2، Postgres، صفحات من السيرفر، عربي RTL |
 | سكولنا | khashabko/schoolna | main | schoolna-web.onrender.com و schoolna-api.onrender.com | Render: Static + Python | Flutter (أندرويد/iOS/ويب) + API بايثون، Postgres |
-| فرصة | hagarshalaan/getforsa | main | getforsa.net | VPS عند Hostinger، النشر بـ GitHub Actions | Django، TypeScript، Postgres، Docker Compose |
+| فرصة | hagarshalaan/getforsa | main | getforsa.net | VPS، النشر بـ GitHub Actions | Django، TypeScript، Postgres، Docker Compose |
 | أصل ووجهة | hagarshalaan/frontend + hagarshalaan/indlinkbackend | main | aslwijhah.com | GitHub Actions تبني صورة Docker | React + Vite، Django |
 | منهج | hagarshalaan/manhaj | main | مش لاقي له نشر | — | Next.js 16، NestJS، Prisma، Postgres |
 
@@ -18,7 +18,6 @@
 - التقنية: Django + DRF تحت /api/v1، واجهة React + Vite + Tailwind، قاعدة Postgres.
 - التشغيل: راجع README جوه الريبو، وفيه docker-compose.dev.yml للتشغيل المحلي.
 - النشر: خدمتين على Render، khashabko-web (Static) و khashabko-api (Docker)، الاتنين بيبنوا من فرع django-rebuild.
-- ملاحظة: الدومين khashabko.com لسه مش محجوز.
 
 ## رابطة (منشار)
 - إيه: دليل الشركات والورش اللي بتشتغل في الخشب في مصر، ومجتمع حواليهم: مقالات بتعليقات وتايم لاين.
@@ -34,8 +33,7 @@
 ## فرصة
 - إيه: سوق لبيع وشراء الاشتراكات (جيم وكورسات) وعروض الشركاء.
 - التقنية: Django + TypeScript + Postgres، Docker Compose.
-- النشر: GitHub Actions باسم Auto Deploy to VPS على كل push لفرع main، والسيرفر عند Hostinger.
-- ملاحظة: الدومين getforsa.net مسجّل عند Hostinger على حساب أحمد.
+- النشر: GitHub Actions باسم Auto Deploy to VPS على كل push لفرع main.
 
 ## أصل ووجهة
 - إيه: بوابة الصناعة السعودية: دليل المصانع وسجلاتها.
