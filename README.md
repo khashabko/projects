@@ -74,6 +74,7 @@
 | مصمم UX (أمير) | [ux-designer.md](guides/ux-designer.md) |
 | مطور Full Stack (عمر) | [full-stack-developer.md](guides/full-stack-developer.md) |
 | منفّذ الاختبار (طارق) | [qa-executor.md](guides/qa-executor.md) |
+| كاتب حالات الاختبار (ياسمين) | [test-design.md](guides/test-design.md) |
 | موظف بيانات بالذكاء الاصطناعي (سامي) | [ai-data-officer.md](guides/ai-data-officer.md) |
 
 ## ريبوهات قديمة، مش جزء من الشغل الحالي
