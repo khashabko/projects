@@ -45,6 +45,37 @@
 - التقنية: monorepo فيه Next.js 16 للويب، وNestJS + Prisma + Postgres للـAPI.
 - الحالة: مش لاقي له سيرفر منشور لحد دلوقتي.
 
+## أدلة العمل
+
+دليل عمل لكل دور في مجلد `guides/`. النص منقول زي ما هو، من غير تلخيص ولا تعديل.
+
+| الدور | الملف |
+|---|---|
+| HR (شيماء) | [hr.md](guides/hr.md) |
+| الأعمال (مصطفى) | [business.md](guides/business.md) |
+| الأفكار والتحسين (فرح) | [ideas-and-improvement.md](guides/ideas-and-improvement.md) |
+| التسويق وSEO (مي) | [marketing-seo.md](guides/marketing-seo.md) |
+| العمليات (إسلام) | [operations.md](guides/operations.md) |
+| جامع بيانات (آلاء) | [data-collector.md](guides/data-collector.md) |
+| جرافيك ديزاينر (هبة) | [graphic-designer.md](guides/graphic-designer.md) |
+| حاكم الحالات (رنا) | [case-governor.md](guides/case-governor.md) |
+| دراسة السوق والجدوى (يوسف) | [market-and-feasibility.md](guides/market-and-feasibility.md) |
+| سكرام ماستر (سلمى) | [scrum-master.md](guides/scrum-master.md) |
+| كاتب التقارير (دينا) | [report-writer.md](guides/report-writer.md) |
+| كاتب التوثيق (أمنية) | [documentation-writer.md](guides/documentation-writer.md) |
+| مبرمج ذكاء اصطناعي (باسم) | [ai-engineer.md](guides/ai-engineer.md) |
+| محلل أعمال (كريم) | [business-analyst.md](guides/business-analyst.md) |
+| مختبر اختبار اختراق (خالد) | [penetration-tester.md](guides/penetration-tester.md) |
+| مدخل بيانات (زياد) | [data-entry.md](guides/data-entry.md) |
+| مدير أعمال (شريف) | [business-manager.md](guides/business-manager.md) |
+| مدير المنتج (مريم) | [product-manager.md](guides/product-manager.md) |
+| مراجع التعليمات (حسام) | [instructions-reviewer.md](guides/instructions-reviewer.md) |
+| مصمم UI (نور) | [ui-designer.md](guides/ui-designer.md) |
+| مصمم UX (أمير) | [ux-designer.md](guides/ux-designer.md) |
+| مطور Full Stack (عمر) | [full-stack-developer.md](guides/full-stack-developer.md) |
+| منفّذ الاختبار (طارق) | [qa-executor.md](guides/qa-executor.md) |
+| موظف بيانات بالذكاء الاصطناعي (سامي) | [ai-data-officer.md](guides/ai-data-officer.md) |
+
 ## ريبوهات قديمة، مش جزء من الشغل الحالي
 woodgalleryweb، dalilOnline، lms، freelms، lms-platform، 4jawalywhatsapp، ColorGame، mizdah، donority-flutter، FlagCodePicker، composeCountryPicker، assesment_inv.
 
